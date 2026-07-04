@@ -1,0 +1,18 @@
+Weather App 🌤️
+Features
+✅ Users enter a city name to fetch weather details.
+✅ Display temperature, humidity, and weather conditions.
+✅ Show an appropriate weather icon (☀️ Sunny, 🌧️ Rainy, ☁️ Cloudy).
+✅ Handle errors for incorrect city names.
+
+
+Concepts to Learn
+🔹 Fetching data from APIs using fetch().
+🔹 Handling JSON responses.
+🔹 Updating the DOM dynamically.
+
+
+Additional Challenge
+🔹 Detect the user’s current location using the Geolocation API.
+🔹 Add a background image that changes based on weather conditions.
+

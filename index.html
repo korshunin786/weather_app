@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Weather App | JavaScript API Project</title>
+
+    <meta
+      name="description"
+      content="Weather application built with JavaScript, Tailwind CSS and OpenWeather API."
+    />
+
+    <meta
+      name="keywords"
+      content="weather app, javascript api project, openweather api"
+    />
+
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:title" content="Weather App" />
+
+    <meta
+      property="og:description"
+      content="Real-time weather information using OpenWeather API"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body
+    id="body"
+    class="min-h-screen bg-gradient-to-r from-blue-500 to-cyan-500 flex items-center justify-center p-4 transition-all duration-500"
+  >
+    <main
+      class="bg-white/90 backdrop-blur-md shadow-xl rounded-2xl p-8 w-full max-w-md"
+    >
+      <h1 class="text-3xl font-bold text-center mb-6">🌤️ Weather App</h1>
+
+      <div class="flex gap-2">
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Enter city name..."
+          class="flex-1 border rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+
+        <button
+          id="searchBtn"
+          class="bg-blue-600 text-white px-5 rounded-lg hover:bg-blue-700"
+        >
+          Search
+        </button>
+      </div>
+
+      <button
+        id="locationBtn"
+        class="w-full mt-3 bg-green-600 text-white py-3 rounded-lg hover:bg-green-700"
+      >
+        📍 Use Current Location
+      </button>
+
+      <div id="error" class="hidden text-red-600 text-center mt-4"></div>
+
+      <div id="weatherCard" class="hidden mt-6 text-center">
+        <div id="weatherIcon" class="text-7xl mb-4"></div>
+
+        <h2 id="cityName" class="text-2xl font-bold"></h2>
+
+        <p id="temperature" class="text-5xl font-bold text-blue-600 my-4"></p>
+
+        <p id="condition" class="text-lg"></p>
+
+        <p id="humidity" class="mt-2"></p>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
